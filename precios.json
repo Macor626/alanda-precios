@@ -1,11 +1,11 @@
 {
   "km": {
-    "furgon": 2,
-    "panel": 4,
-    "f7": 8
+    "furgon": 2.6,
+    "panel": 1.6,
+    "f7": 1.6
   },
   "espera": 5,
   "manip": 20,
-  "t": 1798356645045,
+  "t": 1798356686866,
   "por": "Miguel Ariel Corzo Entenza"
 }
